@@ -6,13 +6,13 @@
     {
       "id": "0x000000E9",
       "name": "SensusCarPlay",
-      "version": "1.0.27-beta",
-      "versionCode": 81,
-      "summary": "全屏 CarPlay + 驾驶屏地图，界面套用 Lysview：主题色白/黑/蓝、车况四卡、DSEG7 数字、车门提醒。1.0.27 修中文方框与启动。",
+      "version": "1.0.31-beta",
+      "versionCode": 85,
+      "summary": "全屏 CarPlay + Lysview 皮肤。1.0.31：门窗未关横幅（展开→收细条→30 秒重复）、USB 有线优先，找不到手机自动转无线。",
       "author": "SensusPlay",
-      "url": "packages/0x000000E9-1.0.27-beta.zip",
-      "size": 1035723,
-      "sha256": "ee3bac4161649c12d865724aaed1901725be9623837b215fdf68a032a4345ceb",
+      "url": "packages/0x000000E9-1.0.31-beta.zip",
+      "size": 1040078,
+      "sha256": "da817674abf60741955f5246cf7158a798bbdbd101d1e04b0f74ba4a3d26207e",
       "ihu": [
         "3.2"
       ]
