@@ -10,11 +10,13 @@
 
 ## 用 Homebrew 源安装
 
-在车机 Homebrew → 源地址填：
+在车机 Homebrew → 源地址填本仓库 `spappstore.json` 的 raw 地址。短名仓库（推荐，输入更省事）：
 
 ```
-https://raw.githubusercontent.com/csco11094995/sensuscarplay-chengdu-homebrew/main/spappstore.json
+https://raw.githubusercontent.com/csco11094995/scp/main/spappstore.json
 ```
+
+长名仓库同内容镜像（`sensuscarplay-chengdu-homebrew`），二选一即可，别两个都加。
 
 添加后列表里会出现 SensusCarPlay，点安装即可。索引指向 `packages/` 下的相对路径，下载走同仓库的 raw 地址。
 
