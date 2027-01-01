@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "SensusCarPlay (Lysview 皮肤)",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "SensusCarPlay",
+      "version": "1.0.25-beta",
+      "versionCode": 79,
+      "summary": "全屏 CarPlay + 驾驶屏地图，界面套用 Lysview：主题色白/黑/蓝、车况四卡、DSEG7 液晶数字、车门未关磨玻璃提醒。",
+      "author": "SensusPlay",
+      "url": "packages/0x000000E9-1.0.25-beta.zip",
+      "size": 389225,
+      "sha256": "cbe8dd848dee3ecd3c13baae3d1007763b0fddd6a5eefe26055ee75b1417f9d4",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
