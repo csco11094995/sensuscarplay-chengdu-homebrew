@@ -3,7 +3,7 @@
 自用的 CarPlay 接收端，界面整套套用 Lysview 外观。**只自己用，不售卖。**
 
 - PackageID：`0x000000E9`（车机里的身份，卸载/升级都按它认）
-- 当前版本：`1.0.25-beta`，Manifest `79`
+- 当前版本：`1.0.27-beta`，Manifest `81`（versionCode 81，1,035,723 字节）
 - 适用：2019 款沃尔沃 S90 智逸（SPA，IHU 3.2）
 - 与 Lysview（`0x000000B9`）互不冲突，可同时安装
 - 与 CarPlay Full（`0x000000DB`）是同一层接收端，两者会抢同一个 iPhone，建议二选一
@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/csco11094995/scp/main/spappstore.json
 
 ## 手动安装
 
-下载本仓库 `packages/0x000000E9-1.0.25-beta.zip`，放到 U 盘（FAT32）任意目录，用 Homebrew 的本地安装功能选择该 zip。
+下载本仓库 `packages/0x000000E9-1.0.27-beta.zip`，放到 U 盘（FAT32）任意目录，用 Homebrew 的本地安装功能选择该 zip。
 
 ## 这一版包含什么
 
